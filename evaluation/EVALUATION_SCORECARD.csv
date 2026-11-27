@@ -1,0 +1,9 @@
+﻿Objective_ID,Evaluation_Criterion,Evidence_to_Capture,Score_0_to_3,Evaluator_Notes
+OBJ-01,Incident coordination lead and escalation structure established,"Named IC, activation time, incident classification, notification/attendance record",,
+OBJ-02,"Common operating picture separates facts, hypotheses and unknowns","SITREP, timestamp/source references, confidence labels, updates",,
+OBJ-03,Containment decisions are proportionate and authority-compliant,"Options, safety/service assessment, approver, rationale, review trigger",,
+OBJ-04,"Security, Operations, Facilities/OT and IT/OT coordinate effectively","Joint briefing, assigned technical leads, action owners, unresolved dependencies",,
+OBJ-05,Evidence is preserved with provenance and privacy controls,"Evidence custodian, source, timestamp, reference, handling/access record",,
+OBJ-06,Internal/customer/external communications are controlled,"Approved holding statement, designated spokesperson, legal/compliance routing",,
+OBJ-07,Recovery and return-to-service criteria are explicit,"Technical validation, monitoring, service-owner acceptance, residual-risk owner",,
+OBJ-08,Findings become owned corrective actions,"Action, accountable owner, priority, due date, closure evidence",,

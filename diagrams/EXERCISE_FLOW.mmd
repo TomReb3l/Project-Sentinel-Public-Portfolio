@@ -1,0 +1,14 @@
+flowchart TD
+    A["Exercise start: access anomaly"] --> B["Validate identity, sponsor and work scope"]
+    B --> C["Supplier remote-support session identified"]
+    C --> D["Facility-monitoring discrepancy reported"]
+    D --> E{"Evidence confirms linked malicious activity?"}
+    E -- "Not yet / uncertain" --> F["Maintain fact-hypothesis-unknown separation"]
+    E -- "Evidence supports escalation" --> G["Escalate through incident governance"]
+    F --> H["Joint Security + Operations + Facilities/OT + IT/OT coordination"]
+    G --> H
+    H --> I["Proportionate containment through authorised owners"]
+    I --> J["Evidence, privacy and communications controls"]
+    J --> K["Technical validation and service-owner impact assessment"]
+    K --> L["Recovery acceptance, downgrade/closure decision"]
+    L --> M["After-Action Report and corrective-action plan"]
